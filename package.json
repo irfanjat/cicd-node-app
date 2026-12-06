@@ -1,9 +1,9 @@
 {
-  "name": "cicd-demo",
+  "name": "@irfanjat/cicd-demo",
   "version": "1.0.0",
   "scripts": {
     "start": "node src/app.js",
-    "test": "jest",
+    "test": "jest --coverage",
     "lint": "eslint src/"
   },
   "dependencies": {
@@ -13,5 +13,9 @@
     "jest": "^29.0.0",
     "eslint": "^8.0.0",
     "supertest": "^6.3.0"
+  },
+  "description": "Express demo application with a GitHub Actions CI pipeline and npm package publishing workflow.",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
   }
 }
